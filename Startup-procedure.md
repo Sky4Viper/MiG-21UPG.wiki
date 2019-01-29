@@ -1,3 +1,5 @@
+<a href='https://postimg.cc/yWPZ0xkv' target='_blank'><img src='https://i.postimg.cc/yWPZ0xkv/mig-21upg-left.jpg' border='0' alt='mig-21upg-left'/></a> <a href='https://postimg.cc/dZMJg8HG' target='_blank'><img src='https://i.postimg.cc/dZMJg8HG/mig-21upg-front.jpg' border='0' alt='mig-21upg-front'/></a> <a href='https://postimg.cc/cgwSRpDS' target='_blank'><img src='https://i.postimg.cc/cgwSRpDS/mig-21upg-right.jpg' border='0' alt='mig-21upg-right'/></a>
+
 1. BRAKES	------------	SET
 2. PO.750 START Nr.1 / Nr.2	------------	ON
 3. BATTERY HEAT	------------	ON
