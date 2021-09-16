@@ -2,6 +2,8 @@
 * **CTRL+W** - master arm<br/>
 * **F** - fire selected weapon<br/>
 
+**NOTE:** D cycles both HUD and MFD. Alternatively you can cycle HUDs and MFD pages independently, using the button under the HUD, and bottom buttons on the MFD, changing weapons on the weapon control panel will cycle HUDs too
+
 * # NAV mode
 <a href="https://postimg.cc/XBjz7ZyP" target="_blank"><img src="https://i.postimg.cc/XBjz7ZyP/fgfs-screen-634.png" alt="fgfs-screen-634"/></a><br/>
 
