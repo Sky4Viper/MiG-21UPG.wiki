@@ -22,7 +22,8 @@
 * Rate of climb: 225 m/s (44,280 ft/min)
 * Wing loading: 452.2 kg/m² (92.7 lb/f²)
 * Maximum g-load: 8.5 g
-* Landing speed: 350 km/h (190 kn), usually with a drogue parachute[136]
+* Landing speed: 350 km/h (190 kn), usually with a break parachute[136]
+* Break parachute is set to rip off at 165 kts
 
 ### Armament
 
